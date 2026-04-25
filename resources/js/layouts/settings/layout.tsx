@@ -1,8 +1,8 @@
 import { Link } from '@inertiajs/react';
 import type { PropsWithChildren } from 'react';
-import Heading from '@/components/heading';
-import { Button } from '@/components/ui/ui/button';
-import { Separator } from '@/components/ui/ui/separator';
+import Heading from '@/components/core/heading';
+import { Button } from '@/components/core/ui/button';
+import { Separator } from '@/components/core/ui/separator';
 import { useCurrentUrl } from '@/hooks/use-current-url';
 import { cn, toUrl } from '@/lib/utils';
 import { edit as editAppearance } from '@/routes/appearance';

@@ -1,5 +1,9 @@
 import { AlertCircleIcon } from 'lucide-react';
-import { Alert, AlertDescription, AlertTitle } from '@/components/ui/ui/alert';
+import {
+    Alert,
+    AlertDescription,
+    AlertTitle,
+} from '@/components/core/ui/alert';
 
 export default function AlertError({
     errors,

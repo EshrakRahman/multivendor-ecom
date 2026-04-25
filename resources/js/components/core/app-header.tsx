@@ -1,34 +1,38 @@
 import { Link, usePage } from '@inertiajs/react';
 import { BookOpen, Folder, LayoutGrid, Menu, Search } from 'lucide-react';
-import AppLogo from '@/components/app-logo';
-import AppLogoIcon from '@/components/app-logo-icon';
-import { Breadcrumbs } from '@/components/breadcrumbs';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/ui/avatar';
-import { Button } from '@/components/ui/ui/button';
+import AppLogo from '@/components/core/app-logo';
+import AppLogoIcon from '@/components/core/app-logo-icon';
+import { Breadcrumbs } from '@/components/core/breadcrumbs';
+import {
+    Avatar,
+    AvatarFallback,
+    AvatarImage,
+} from '@/components/core/ui/avatar';
+import { Button } from '@/components/core/ui/button';
 import {
     DropdownMenu,
     DropdownMenuContent,
     DropdownMenuTrigger,
-} from '@/components/ui/ui/dropdown-menu';
+} from '@/components/core/ui/dropdown-menu';
 import {
     NavigationMenu,
     NavigationMenuItem,
     NavigationMenuList,
     navigationMenuTriggerStyle,
-} from '@/components/ui/ui/navigation-menu';
+} from '@/components/core/ui/navigation-menu';
 import {
     Sheet,
     SheetContent,
     SheetHeader,
     SheetTitle,
     SheetTrigger,
-} from '@/components/ui/ui/sheet';
+} from '@/components/core/ui/sheet';
 import {
     Tooltip,
     TooltipContent,
     TooltipTrigger,
-} from '@/components/ui/ui/tooltip';
-import { UserMenuContent } from '@/components/user-menu-content';
+} from '@/components/core/ui/tooltip';
+import { UserMenuContent } from '@/components/core/user-menu-content';
 import { useCurrentUrl } from '@/hooks/use-current-url';
 import { useInitials } from '@/hooks/use-initials';
 import { cn, toUrl } from '@/lib/utils';

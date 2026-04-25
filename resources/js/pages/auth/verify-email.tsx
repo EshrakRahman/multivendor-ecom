@@ -1,8 +1,8 @@
 // Components
 import { Form, Head } from '@inertiajs/react';
-import TextLink from '@/components/text-link';
-import { Button } from '@/components/ui/ui/button';
-import { Spinner } from '@/components/ui/ui/spinner';
+import TextLink from '@/components/core/text-link';
+import { Button } from '@/components/core/ui/button';
+import { Spinner } from '@/components/core/ui/spinner';
 import { logout } from '@/routes';
 import { send } from '@/routes/verification';
 

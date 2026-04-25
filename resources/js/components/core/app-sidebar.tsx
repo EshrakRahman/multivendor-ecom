@@ -1,9 +1,9 @@
 import { Link } from '@inertiajs/react';
 import { BookOpen, FolderGit2, LayoutGrid } from 'lucide-react';
-import AppLogo from '@/components/app-logo';
-import { NavFooter } from '@/components/nav-footer';
-import { NavMain } from '@/components/nav-main';
-import { NavUser } from '@/components/nav-user';
+import AppLogo from '@/components/core/app-logo';
+import { NavFooter } from '@/components/core/nav-footer';
+import { NavMain } from '@/components/core/nav-main';
+import { NavUser } from '@/components/core/nav-user';
 import {
     Sidebar,
     SidebarContent,
@@ -12,7 +12,7 @@ import {
     SidebarMenu,
     SidebarMenuButton,
     SidebarMenuItem,
-} from '@/components/ui/ui/sidebar';
+} from '@/components/core/ui/sidebar';
 import { dashboard } from '@/routes';
 import type { NavItem } from '@/types';
 

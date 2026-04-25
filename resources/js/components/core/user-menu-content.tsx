@@ -5,8 +5,8 @@ import {
     DropdownMenuItem,
     DropdownMenuLabel,
     DropdownMenuSeparator,
-} from '@/components/ui/ui/dropdown-menu';
-import { UserInfo } from '@/components/user-info';
+} from '@/components/core/ui/dropdown-menu';
+import { UserInfo } from '@/components/core/user-info';
 import { useMobileNavigation } from '@/hooks/use-mobile-navigation';
 import { logout } from '@/routes';
 import { edit } from '@/routes/profile';

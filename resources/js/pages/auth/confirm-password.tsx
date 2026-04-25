@@ -1,9 +1,9 @@
 import { Form, Head } from '@inertiajs/react';
-import InputError from '@/components/input-error';
-import PasswordInput from '@/components/password-input';
-import { Button } from '@/components/ui/ui/button';
-import { Label } from '@/components/ui/ui/label';
-import { Spinner } from '@/components/ui/ui/spinner';
+import InputError from '@/components/core/input-error';
+import PasswordInput from '@/components/core/password-input';
+import { Button } from '@/components/core/ui/button';
+import { Label } from '@/components/core/ui/label';
+import { Spinner } from '@/components/core/ui/spinner';
 import { store } from '@/routes/password/confirm';
 
 export default function ConfirmPassword() {
